@@ -1,0 +1,36 @@
+.card-dashboard {
+    background: linear-gradient(135deg, #121212 0%, #1a1a1a 100%);
+    border: 1px solid rgba(138, 43, 226, 0.1);
+    transition: all 0.3s ease;
+}
+
+.card-dashboard:hover {
+    border-color: rgba(138, 43, 226, 0.3);
+    transform: translateY(-2px);
+}
+
+.metric-positive {
+    color: #00ff88;
+}
+
+.metric-negative {
+    color: #ff4444;
+}
+
+.purple-gradient {
+    background: linear-gradient(135deg, #8A2BE2 0%, #b968ff 100%);
+}
+
+.asset-row {
+    transition: all 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.asset-row:hover {
+    background: rgba(138, 43, 226, 0.05);
+}
+
+.sparkline {
+    width: 80px;
+    height: 30px;
+}
